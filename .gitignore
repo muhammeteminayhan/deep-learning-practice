@@ -1,0 +1,33 @@
+# Secrets
+.env
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Trained models / weights
+*.h5
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.pkl
+*.joblib
+
+# Vector stores / runtime data
+*.faiss
+*.db
+*.sqlite
+
+# Datasets (download locally)
+chest_xray/
+data/*.csv
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
